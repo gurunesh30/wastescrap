@@ -146,7 +146,7 @@ import * as THREE from 'three';
         <div class="footer-top">
           <div class="footer-brand">
             <div class="footer-logo">
-              <img src="assets/logo.png" alt="ScrapHome" class="footer-logo-img" />
+              <img src="assets/main.png" alt="ScrapHome" class="footer-logo-img" />
             </div>
             <p class="footer-tagline">Turning waste into value. Building a sustainable tomorrow, today.</p>
           </div>
@@ -770,8 +770,8 @@ import * as THREE from 'three';
     }
 
     .footer-logo-img {
-      width: 48px;
-      height: 48px;
+      height: 60px;
+      width: auto;
       object-fit: contain;
       border-radius: 8px;
     }
