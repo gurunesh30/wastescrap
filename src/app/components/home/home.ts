@@ -15,7 +15,7 @@ import * as THREE from 'three';
           <div class="hero-row">
             <div class="hero-text-content">
               <h1 class="hero-title animate-in">
-                Clean Your <br> <span class="accent">Sweet Home & Industry</span>
+                Metal Scrap &amp; <br> <span class="accent">Waste Collection in Coimbatore</span>
               </h1>
               <p class="hero-quote animate-in-delay">
                 "Sustainability is no longer about doing less harm. It's about doing more good."
@@ -24,6 +24,10 @@ import * as THREE from 'three';
                 <div class="quote-card glass-card">
                   <p class="bold-quote">"Clean space, clear mind. We pick up your scrap, you pick up the peace."</p>
                 </div>
+              </div>
+              <div class="hero-cta-group animate-in-more-delay">
+                <a href="tel:+919042737339" class="cta-btn cta-call">Call Now for Pickup</a>
+                <a href="https://wa.me/919042737339?text=Hi%2C%20I%20have%20metal%20scrap%20for%20pickup%20in%20Coimbatore" target="_blank" rel="noopener" class="cta-btn cta-whatsapp">WhatsApp for Rates</a>
               </div>
               
               <a href="#services" class="scroll-indicator animate-in-more-delay">
@@ -138,6 +142,38 @@ import * as THREE from 'three';
         </div>
       </section>
 
+      <!-- ===== MATERIALS & SERVICE AREAS SECTION ===== -->
+      <section class="seo-section" id="materials">
+        <div class="seo-container">
+          <div class="seo-grid">
+            <div class="seo-card glass-card">
+              <span class="section-tag">What We Buy</span>
+              <h2 class="section-title">Materials <span class="accent">Accepted</span></h2>
+              <div class="title-underline"></div>
+              <ul class="materials-list">
+                <li>Iron &amp; Steel Scrap</li>
+                <li>Copper &amp; Brass Scrap</li>
+                <li>Aluminium Scrap</li>
+                <li>Stainless Steel Scrap</li>
+                <li>Industrial &amp; Lathe/Factory Metal Waste</li>
+                <li>Electrical Cable &amp; Motor Scrap</li>
+              </ul>
+            </div>
+
+            <div class="seo-card glass-card" id="service-areas">
+              <span class="section-tag">Where We Serve</span>
+              <h2 class="section-title">Service <span class="accent">Areas</span></h2>
+              <div class="title-underline"></div>
+              <p class="areas-text">
+                We provide doorstep metal scrap pickup and instant digital weighing across Coimbatore, including
+                Peelamedu, Ganapathy, Gandhipuram, SIDCO Industrial Estate, Kurichi, Sulur, Singanallur, Thudiyalur,
+                and Saravanampatti.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- ===== NO CONTACT SECTION (Removed as per request) ===== -->
 
 
@@ -155,6 +191,7 @@ import * as THREE from 'three';
               <h4>Quick Links</h4>
               <a href="#hero">Home</a>
               <a href="#services">Services</a>
+              <a href="#materials">Materials</a>
               <a href="#about">About</a>
             </div>
             <div class="footer-col">
@@ -163,6 +200,16 @@ import * as THREE from 'three';
               <a href="#services">E-Waste</a>
               <a href="#services">Metal Scrap</a>
               <a href="#services">Paper Scrap</a>
+            </div>
+            <div class="footer-col">
+              <h4>Contact</h4>
+              <address class="footer-address">
+                <strong>ScrapHome</strong><br>
+                [Street Address / Area]<br>
+                Coimbatore, TN [PIN Code], India<br>
+                <a href="tel:+919042737339">+91 9042737339</a>
+                <a href="mailto:novamobilespdm@gmail.com">novamobilespdm@gmail.com</a>
+              </address>
             </div>
           </div>
         </div>
@@ -849,6 +896,102 @@ import * as THREE from 'three';
       display: block;
     }
 
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 1.5rem;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      padding: 12px 24px;
+      border-radius: 14px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .cta-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(39, 174, 96, 0.2);
+    }
+
+    .cta-call {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: #fff;
+    }
+
+    .cta-whatsapp {
+      background: rgba(255, 255, 255, 0.9);
+      color: var(--primary);
+      border: 2px solid var(--primary);
+    }
+
+    .seo-section {
+      position: relative;
+      z-index: 1;
+      padding: 80px 5%;
+      background: rgba(248, 250, 252, 0.95);
+    }
+
+    .seo-container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .seo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+
+    .seo-card {
+      padding: 36px;
+      border-radius: 28px;
+      background: rgba(255, 255, 255, 0.9);
+    }
+
+    .materials-list {
+      list-style: none;
+      margin-top: 1.5rem;
+      display: grid;
+      gap: 10px;
+      color: var(--text-main);
+      font-weight: 500;
+    }
+
+    .materials-list li::before {
+      content: '\\2022';
+      color: var(--primary);
+      font-weight: 800;
+      margin-right: 10px;
+    }
+
+    .areas-text {
+      margin-top: 1.5rem;
+      color: var(--text-dim);
+      font-size: 1.05rem;
+      line-height: 1.8;
+    }
+
+    .footer-address {
+      font-style: normal;
+      color: rgba(255, 255, 255, 0.6);
+      font-size: 0.95rem;
+      line-height: 1.7;
+    }
+
+    .footer-address strong {
+      color: #fff;
+    }
+
+    .footer-address a {
+      margin-top: 6px;
+      margin-bottom: 0;
+    }
+
     .footer-bottom {
       text-align: center;
       padding: 2rem 5%;
@@ -883,6 +1026,9 @@ import * as THREE from 'three';
       }
       .hero-quote, .quote-card {
         margin: 0 auto 1.5rem;
+      }
+      .hero-cta-group {
+        justify-content: center;
       }
       .scroll-indicator {
         align-items: center;

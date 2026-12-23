@@ -9,7 +9,7 @@ import { Component } from '@angular/core';
       <p class="subtitle animate-in-delay">Get in touch with us today for a free estimate.</p>
 
       <div class="contact-details animate-in-more-delay">
-        <a href="https://wa.me/919042737339" target="_blank" class="detail-link">
+        <a href="https://wa.me/919042737339?text=Hi%2C%20I%20have%20metal%20scrap%20for%20pickup%20in%20Coimbatore" target="_blank" rel="noopener" class="detail-link">
           <div class="detail-item glass-card">
             <span class="icon">💬</span>
             <div class="info">
