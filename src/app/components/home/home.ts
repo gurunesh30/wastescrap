@@ -37,7 +37,7 @@ import * as THREE from 'three';
             </div>
 
             <div class="hero-main-image-wrapper animate-in-delay">
-              <img src="assets/hero.png" alt="ScrapHome - Professional scrap collection" class="hero-main-image" />
+              <img src="assets/hero.png" alt="ScrapHome metal scrap pickup service in Coimbatore" class="hero-main-image" />
             </div>
           </div>
         </div>
@@ -98,7 +98,7 @@ import * as THREE from 'three';
 
             <div class="service-banner-container">
               <div class="service-banner">
-                <img src="assets/service.png" alt="Doorstep scrap pickup service" class="service-banner-img" />
+                <img src="assets/service.png" alt="Doorstep metal scrap pickup truck in Coimbatore" loading="lazy" class="service-banner-img" />
               </div>
             </div>
           </div>
@@ -110,7 +110,7 @@ import * as THREE from 'three';
         <div class="about-wrapper">
           <div class="about-visual">
             <div class="about-image-container">
-              <img src="assets/about.png" alt="Sustainability and eco-friendly recycling" class="about-image" />
+              <img src="assets/about.png" alt="Eco-friendly metal scrap recycling in Coimbatore" loading="lazy" class="about-image" />
               <div class="orbit-ring ring-1"></div>
               <div class="orbit-ring ring-2"></div>
               <div class="orbit-ring ring-3"></div>
@@ -182,7 +182,7 @@ import * as THREE from 'three';
         <div class="footer-top">
           <div class="footer-brand">
             <div class="footer-logo">
-              <img src="assets/main.png" alt="ScrapHome" class="footer-logo-img" />
+              <img src="assets/main.png" alt="ScrapHome Coimbatore logo" loading="lazy" class="footer-logo-img" />
             </div>
             <p class="footer-tagline">Turning waste into value. Building a sustainable tomorrow, today.</p>
           </div>

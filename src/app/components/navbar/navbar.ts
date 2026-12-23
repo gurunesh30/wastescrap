@@ -10,7 +10,7 @@ import { CommonModule } from '@angular/common';
     <nav class="navbar glass-card" [class.menu-open]="isMenuOpen()">
       <div class="navbar-main">
         <div class="logo-area" routerLink="/" style="cursor: pointer;" (click)="closeMenu()">
-          <img src="assets/main.png" alt="ScrapHome Logo" class="logo-img" />
+          <img src="assets/main.png" alt="ScrapHome metal scrap collection logo" class="logo-img" />
           <span class="logo-scrap">SCRAP</span>
         </div>
         
