@@ -11,7 +11,7 @@ import { Component } from '@angular/core';
       <div class="contact-details animate-in-more-delay">
         <a href="https://wa.me/919042737339?text=Hi%2C%20I%20have%20metal%20scrap%20for%20pickup%20in%20Coimbatore" target="_blank" rel="noopener" class="detail-link">
           <div class="detail-item glass-card">
-            <span class="icon">💬</span>
+            <span class="icon">&#9990;</span>
             <div class="info">
               <h3>WhatsApp</h3>
               <p>+91 9042737339</p>
@@ -21,7 +21,7 @@ import { Component } from '@angular/core';
 
         <a href="mailto:novamobilespdm@gmail.com" class="detail-link">
           <div class="detail-item glass-card">
-            <span class="icon">📧</span>
+            <span class="icon">&#9993;&#xFE0E;</span>
             <div class="info">
               <h3>Email</h3>
               <p>novamobilespdm@gmail.com</p>
@@ -31,7 +31,7 @@ import { Component } from '@angular/core';
 
         <a href="tel:+919042737339" class="detail-link">
           <div class="detail-item glass-card">
-            <span class="icon">📞</span>
+            <span class="icon">&#9742;&#xFE0E;</span>
             <div class="info">
               <h3>Phone</h3>
               <p>+91 9042737339</p>

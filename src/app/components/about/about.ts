@@ -6,7 +6,7 @@ import { Component } from '@angular/core';
   template: `
     <div class="page-container">
       <div class="about-hero glass-card animate-in">
-        <div class="recycle-logo">♲</div>
+        <div class="recycle-logo">&#9842;</div>
         <h1 class="page-title">Who <span class="accent">We Are</span></h1>
         <p class="about-text">
           ScrapHome is a leading provider of professional scrap collection and management services. We believe in a zero-waste future and are committed to helping our customers reduce their environmental footprint.

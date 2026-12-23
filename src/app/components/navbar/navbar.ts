@@ -23,7 +23,7 @@ import { CommonModule } from '@angular/common';
 
         <div class="nav-actions">
           <a href="tel:+919042737339" class="call-now-btn">
-            <span class="call-icon">📞</span>
+            <span class="call-icon">&#9742;&#xFE0E;</span>
             <div class="call-content hide-mobile">
               <span class="call-label">Call Now</span>
               <span class="call-number">+91 9042737339</span>

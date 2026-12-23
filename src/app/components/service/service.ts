@@ -9,17 +9,17 @@ import { Component } from '@angular/core';
       
       <div class="grid">
         <div class="glass-card animate-in-delay">
-          <div class="service-icon">📍</div>
+          <div class="service-icon">&#8982;</div>
           <h3>Available for Coimbatore only</h3>
           <p>Exclusively serving the Coimbatore region with dedicated local support.</p>
         </div>
         <div class="glass-card animate-in-more-delay">
-          <div class="service-icon">🚚</div>
+          <div class="service-icon">&#8962;</div>
           <h3>Door step pickup</h3>
           <p>No need to travel. We come directly to your home at your convenience.</p>
         </div>
         <div class="glass-card animate-in-more-delay">
-          <div class="service-icon">⚡</div>
+          <div class="service-icon">&#10710;</div>
           <h3>Save your time</h3>
           <p>Quick schedules and efficient collection process to value your time.</p>
         </div>

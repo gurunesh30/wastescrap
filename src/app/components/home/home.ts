@@ -31,7 +31,7 @@ import * as THREE from 'three';
               </div>
               
               <a href="#services" class="scroll-indicator animate-in-more-delay">
-                <span class="scroll-arrow">↓</span>
+                <span class="scroll-arrow">&darr;</span>
                 <span>Explore Our Services</span>
               </a>
             </div>
@@ -43,12 +43,12 @@ import * as THREE from 'three';
         </div>
 
         <!-- Floating Elements -->
-        <div class="floater" style="top: 20%; left: 5%; font-size: 2.5rem;">📦</div>
-        <div class="floater" style="top: 50%; left: 88%; font-size: 3rem;">♻️</div>
-        <div class="floater" style="top: 12%; left: 65%; font-size: 2rem;">🚚</div>
-        <div class="floater" style="top: 75%; left: 8%; font-size: 2.8rem;">🏠</div>
-        <div class="floater" style="top: 35%; left: 95%; font-size: 2rem;">🔧</div>
-        <div class="floater" style="top: 82%; left: 80%; font-size: 2.2rem;">🌿</div>
+        <div class="floater" style="top: 20%; left: 5%; font-size: 2.5rem;">&#9638;</div>
+        <div class="floater" style="top: 50%; left: 88%; font-size: 3rem;">&#9842;</div>
+        <div class="floater" style="top: 12%; left: 65%; font-size: 2rem;">&#10148;</div>
+        <div class="floater" style="top: 75%; left: 8%; font-size: 2.8rem;">&#8962;</div>
+        <div class="floater" style="top: 35%; left: 95%; font-size: 2rem;">&#9881;&#xFE0E;</div>
+        <div class="floater" style="top: 82%; left: 80%; font-size: 2.2rem;">&#10086;</div>
       </section>
 
       <!-- ===== SERVICES SECTION ===== -->
@@ -65,7 +65,7 @@ import * as THREE from 'three';
               <div class="services-grid">
                 <div class="service-card glass-card" id="service-1">
                   <div class="service-icon-wrapper">
-                    <div class="service-icon">📍</div>
+                    <div class="service-icon">&#8982;</div>
                     <div class="icon-glow"></div>
                   </div>
                   <div class="service-content-wrapper">
@@ -75,7 +75,7 @@ import * as THREE from 'three';
                 </div>
                 <div class="service-card glass-card" id="service-2">
                   <div class="service-icon-wrapper">
-                    <div class="service-icon">🚚</div>
+                    <div class="service-icon">&#8962;</div>
                     <div class="icon-glow"></div>
                   </div>
                   <div class="service-content-wrapper">
@@ -85,7 +85,7 @@ import * as THREE from 'three';
                 </div>
                 <div class="service-card glass-card" id="service-3">
                   <div class="service-icon-wrapper">
-                    <div class="service-icon">⚡</div>
+                    <div class="service-icon">&#10710;</div>
                     <div class="icon-glow"></div>
                   </div>
                   <div class="service-content-wrapper">
@@ -218,7 +218,7 @@ import * as THREE from 'three';
 
 
         <div class="footer-bottom">
-          <p>&copy; 2026 ScrapHome. All rights reserved. Built with 💚 for the planet.</p>
+          <p>&copy; 2026 ScrapHome. All rights reserved. Built with <span class="accent">&hearts;</span> for the planet.</p>
         </div>
       </footer>
     </div>
