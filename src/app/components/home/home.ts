@@ -206,7 +206,7 @@ import * as THREE from 'three';
               <address class="footer-address">
                 <strong>ScrapHome</strong><br>
                 Palladam<br>
-                Coimbatore, TN 641664, India<br>
+                Tiruppur, TN 641664, India<br>
                 <a href="tel:+919042737339">+91 9042737339</a>
                 <a href="mailto:novamobilespdm@gmail.com">novamobilespdm@gmail.com</a>
               </address>
