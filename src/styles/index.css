@@ -1,0 +1,140 @@
+:root {
+  --surface: #f5f7f4;
+  --surface-alt: #edf2ec;
+  --surface-card: #ffffff;
+  --surface-dark: #0e1e16;
+  --surface-dark-elevated: #152b20;
+
+  --ink: #13211a;
+  --ink-muted: #465a50;
+  --ink-on-dark: #eef5f0;
+  --ink-on-dark-muted: rgba(238, 245, 240, 0.72);
+
+  --primary: #15803d;
+  --primary-bright: #16a34a;
+  --accent: #22c55e;
+  --accent-soft: #dcfce7;
+  --teal: #0f766e;
+
+  --line: rgba(19, 33, 26, 0.1);
+  --line-strong: rgba(21, 128, 61, 0.25);
+
+  --radius-outer: 24px;
+  --radius-md: 16px;
+  --radius-sm: 12px;
+  --radius-pill: 999px;
+
+  --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+  --container: 1200px;
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --shadow-soft: 0 18px 45px -24px rgba(14, 30, 22, 0.18);
+  --shadow-card: 0 10px 30px -18px rgba(14, 30, 22, 0.12);
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--surface);
+  color: var(--ink);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+  color: var(--ink);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
+
+.container {
+  width: min(100% - (var(--gutter) * 2), var(--container));
+  margin-inline: auto;
+}
+
+.accent {
+  color: var(--primary-bright);
+}
+
+.section-heading {
+  font-size: clamp(2rem, 4.4vw, 3.1rem);
+  text-wrap: balance;
+}
+
+.section-lead {
+  color: var(--ink-muted);
+  font-size: clamp(1rem, 1.4vw, 1.125rem);
+  line-height: 1.7;
+  max-width: 58ch;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--surface);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--primary), var(--accent));
+  border-radius: var(--radius-pill);
+}
+
+::selection {
+  background: rgba(22, 163, 74, 0.22);
+  color: var(--ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
