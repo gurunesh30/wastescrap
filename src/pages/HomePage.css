@@ -22,16 +22,20 @@
   overflow: hidden;
   pointer-events: none;
   background:
-    radial-gradient(ellipse 65% 55% at 72% 45%, rgba(34, 197, 94, 0.2), transparent 72%),
-    radial-gradient(ellipse 55% 45% at 22% 72%, rgba(15, 118, 110, 0.14), transparent 70%);
-  mask-image: linear-gradient(#000 68%, rgba(0, 0, 0, 0.85) 80%, rgba(0, 0, 0, 0.15) 94%, transparent 100%);
+    radial-gradient(ellipse 65% 55% at 68% 45%, rgba(13, 92, 47, 0.28), transparent 72%),
+    radial-gradient(ellipse 55% 45% at 22% 72%, rgba(11, 89, 82, 0.18), transparent 70%);
+  mask-image: linear-gradient(#000 72%, rgba(0, 0, 0, 0.88) 84%, rgba(0, 0, 0, 0.18) 95%, transparent 100%);
   -webkit-mask-image: linear-gradient(
-    #000 68%,
-    rgba(0, 0, 0, 0.85) 80%,
-    rgba(0, 0, 0, 0.15) 94%,
+    #000 72%,
+    rgba(0, 0, 0, 0.88) 84%,
+    rgba(0, 0, 0, 0.18) 95%,
     transparent 100%
   );
-  opacity: 0.72;
+  opacity: 0.94;
+}
+
+.hero__art .prism-canvas {
+  filter: brightness(0.52) contrast(1.25) saturate(1.2);
 }
 
 .hero__art::after {
@@ -40,10 +44,10 @@
   inset: 0;
   z-index: 1;
   background: radial-gradient(
-    ellipse 62% 58% at 28% 48%,
-    rgba(245, 247, 244, 0.92) 8%,
-    rgba(245, 247, 244, 0.62) 48%,
-    transparent 88%
+    ellipse 52% 48% at 26% 48%,
+    rgba(228, 239, 230, 0.72) 0%,
+    rgba(228, 239, 230, 0.36) 46%,
+    transparent 82%
   );
 }
 
@@ -126,7 +130,7 @@
 }
 
 .btn--secondary {
-  background: rgba(255, 255, 255, 0.92);
+  background: rgba(238, 245, 239, 0.9);
   color: var(--ink);
   border: 1px solid var(--line-strong);
 }
@@ -182,8 +186,8 @@
   width: min(100%, 460px);
   padding: var(--inner-p);
   border-radius: var(--outer-r);
-  background: rgba(255, 255, 255, 0.72);
-  border: 1px solid rgba(19, 33, 26, 0.08);
+  background: rgba(238, 245, 239, 0.72);
+  border: 1px solid rgba(11, 31, 20, 0.12);
   box-shadow: var(--shadow-soft);
   backdrop-filter: blur(8px);
 }
@@ -380,7 +384,7 @@
   aspect-ratio: 1 / 1;
   object-fit: contain;
   border-radius: max(0px, calc(var(--outer-r) - var(--inner-p)));
-  background: #ffffff;
+  background: var(--surface-card);
 }
 
 .about__copy {
@@ -514,8 +518,8 @@
   .hero__art::after {
     background: radial-gradient(
       ellipse 88% 58% at 50% 34%,
-      rgba(245, 247, 244, 0.92) 10%,
-      rgba(245, 247, 244, 0.66) 50%,
+      rgba(228, 239, 230, 0.78) 6%,
+      rgba(228, 239, 230, 0.42) 48%,
       transparent 90%
     );
   }

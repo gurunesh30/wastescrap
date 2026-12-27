@@ -2,7 +2,7 @@
   padding-top: clamp(7.5rem, 11vw, 9.5rem);
   padding-bottom: clamp(4rem, 7vw, 6rem);
   background:
-    radial-gradient(ellipse 65% 45% at 50% 0%, rgba(34, 197, 94, 0.12), transparent 70%),
+    radial-gradient(ellipse 68% 48% at 50% 0%, rgba(13, 92, 47, 0.2), transparent 72%),
     var(--surface);
   min-height: 85vh;
 }

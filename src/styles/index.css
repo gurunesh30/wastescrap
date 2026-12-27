@@ -1,23 +1,23 @@
 :root {
-  --surface: #f5f7f4;
-  --surface-alt: #edf2ec;
-  --surface-card: #ffffff;
-  --surface-dark: #0e1e16;
-  --surface-dark-elevated: #152b20;
+  --surface: #e4efe6;
+  --surface-alt: #d5e5d8;
+  --surface-card: #eef5ef;
+  --surface-dark: #0a1b12;
+  --surface-dark-elevated: #122a1d;
 
-  --ink: #13211a;
-  --ink-muted: #465a50;
-  --ink-on-dark: #eef5f0;
-  --ink-on-dark-muted: rgba(238, 245, 240, 0.72);
+  --ink: #0b1f14;
+  --ink-muted: #2d4739;
+  --ink-on-dark: #ebf4ee;
+  --ink-on-dark-muted: rgba(235, 244, 238, 0.74);
 
-  --primary: #15803d;
-  --primary-bright: #16a34a;
-  --accent: #22c55e;
-  --accent-soft: #dcfce7;
-  --teal: #0f766e;
+  --primary: #0d5c2f;
+  --primary-bright: #12783e;
+  --accent: #16a34a;
+  --accent-soft: #c5e3cd;
+  --teal: #0b5952;
 
-  --line: rgba(19, 33, 26, 0.1);
-  --line-strong: rgba(21, 128, 61, 0.25);
+  --line: rgba(11, 31, 20, 0.12);
+  --line-strong: rgba(13, 92, 47, 0.3);
 
   --radius-outer: 24px;
   --radius-md: 16px;
@@ -104,6 +104,10 @@ button {
   font-size: clamp(1rem, 1.4vw, 1.125rem);
   line-height: 1.7;
   max-width: 58ch;
+}
+
+.spotlight-card__border {
+  background: var(--line);
 }
 
 /* Scrollbar */

@@ -17,7 +17,7 @@ import {
 } from '../data/site';
 import './HomePage.css';
 
-const PRISM_COLORS = ['#15803d', '#22c55e', '#0f766e', '#86efac'];
+const PRISM_COLORS = ['#006b34', '#008c45', '#00593c', '#0a7a42'];
 
 const TICKER_TEXT = [
   'Iron & Steel Scrap  \u2022  Copper & Brass  \u2022  Aluminium  \u2022  Stainless Steel  \u2022  Industrial Waste  \u2022  Electrical Cables',
@@ -40,15 +40,16 @@ export default function HomePage() {
           {motionOK && (
             <Prism
               animationType="rotate"
-              timeScale={0.32}
+              timeScale={0.35}
               height={3.6}
               baseWidth={5.2}
-              scale={3.4}
+              scale={3.7}
               colors={PRISM_COLORS}
-              glow={0.85}
-              saturation={1.15}
+              glow={2.4}
+              saturation={1.35}
+              colorFrequency={1.15}
               interactive
-              hoverStrength={1.2}
+              hoverStrength={1.3}
               resolution={0.5}
               lightMode
               intro={false}
