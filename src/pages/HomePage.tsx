@@ -17,7 +17,7 @@ import {
 } from '../data/site';
 import './HomePage.css';
 
-const PRISM_COLORS = ['#006b34', '#008c45', '#00593c', '#0a7a42'];
+const PRISM_COLORS = ['#0b3d33', '#0d9488', '#0e7490', '#67e8f9'];
 
 const TICKER_TEXT = [
   'Iron & Steel Scrap  \u2022  Copper & Brass  \u2022  Aluminium  \u2022  Stainless Steel  \u2022  Industrial Waste  \u2022  Electrical Cables',
@@ -45,8 +45,8 @@ export default function HomePage() {
               baseWidth={5.2}
               scale={3.7}
               colors={PRISM_COLORS}
-              glow={2.4}
-              saturation={1.35}
+              glow={2.3}
+              saturation={1.25}
               colorFrequency={1.15}
               interactive
               hoverStrength={1.3}
