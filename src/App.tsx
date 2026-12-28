@@ -29,6 +29,9 @@ function ScrollManager() {
 export default function App() {
   return (
     <BrowserRouter>
+      <div className="site-bg-logo" aria-hidden="true">
+        <img src="/assets/logo.gif" alt="" className="site-bg-logo__img" />
+      </div>
       <ScrollManager />
       <Navbar />
       <Routes>

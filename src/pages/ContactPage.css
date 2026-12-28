@@ -1,9 +1,9 @@
 .contact-page {
+  position: relative;
+  z-index: 1;
   padding-top: clamp(7.5rem, 11vw, 9.5rem);
   padding-bottom: clamp(4rem, 7vw, 6rem);
-  background:
-    radial-gradient(ellipse 68% 48% at 50% 0%, rgba(13, 92, 47, 0.2), transparent 72%),
-    var(--surface);
+  background: radial-gradient(ellipse 68% 48% at 50% 0%, rgba(13, 92, 47, 0.16), transparent 72%);
   min-height: 85vh;
 }
 
@@ -12,6 +12,16 @@
   max-width: 60ch;
   margin-inline: auto;
   margin-bottom: clamp(2.5rem, 5vw, 3.5rem);
+}
+
+.contact-page__brand {
+  font-family: var(--font-display);
+  font-size: clamp(1.15rem, 2.2vw, 1.5rem);
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--primary);
+  margin-bottom: 0.5rem;
 }
 
 .contact-page__title {
@@ -48,7 +58,9 @@
   height: 100%;
   padding: 1.4rem 1.5rem;
   border-radius: var(--radius-outer);
-  background: var(--surface-card);
+  background: rgba(238, 245, 239, 0.84);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
   border: 1px solid var(--line);
   box-shadow: var(--shadow-card);
   transition: transform 180ms ease;

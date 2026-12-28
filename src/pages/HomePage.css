@@ -1,4 +1,6 @@
 .home-page {
+  position: relative;
+  z-index: 1;
   width: 100%;
   overflow-x: clip;
 }
@@ -7,7 +9,7 @@
 .hero {
   position: relative;
   isolation: isolate;
-  background: var(--surface);
+  background: transparent;
   padding-top: clamp(7.25rem, 11vw, 9.5rem);
   padding-bottom: clamp(4rem, 7vw, 6rem);
   min-height: min(92vh, 880px);
@@ -22,8 +24,8 @@
   overflow: hidden;
   pointer-events: none;
   background:
-    radial-gradient(ellipse 64% 54% at 70% 44%, rgba(103, 232, 249, 0.24), transparent 72%),
-    radial-gradient(ellipse 56% 48% at 24% 72%, rgba(11, 61, 51, 0.26), transparent 70%);
+    radial-gradient(ellipse 64% 54% at 70% 44%, rgba(103, 232, 249, 0.16), transparent 72%),
+    radial-gradient(ellipse 56% 48% at 24% 72%, rgba(11, 61, 51, 0.16), transparent 70%);
   mask-image: linear-gradient(#000 72%, rgba(0, 0, 0, 0.88) 84%, rgba(0, 0, 0, 0.18) 95%, transparent 100%);
   -webkit-mask-image: linear-gradient(
     #000 72%,
@@ -31,7 +33,7 @@
     rgba(0, 0, 0, 0.18) 95%,
     transparent 100%
   );
-  opacity: 0.94;
+  opacity: 0.78;
 }
 
 .hero__art .prism-canvas {
@@ -44,9 +46,9 @@
   inset: 0;
   z-index: 1;
   background: radial-gradient(
-    ellipse 52% 48% at 26% 48%,
-    rgba(228, 239, 230, 0.72) 0%,
-    rgba(228, 239, 230, 0.36) 46%,
+    ellipse 52% 48% at 24% 48%,
+    rgba(228, 239, 230, 0.42) 0%,
+    rgba(228, 239, 230, 0.16) 46%,
     transparent 82%
   );
 }
@@ -232,7 +234,7 @@
 /* ===== LIQUID DRAG SHOWCASE ===== */
 .showcase {
   padding-block: clamp(4rem, 7vw, 6.5rem);
-  background: var(--surface);
+  background: rgba(228, 239, 230, 0.24);
 }
 
 .showcase__header {
@@ -277,7 +279,7 @@
 /* ===== SERVICES ===== */
 .services {
   padding-block: clamp(4rem, 7vw, 6.5rem);
-  background: var(--surface-alt);
+  background: rgba(213, 229, 216, 0.38);
 }
 
 .services__layout {
@@ -304,7 +306,9 @@
   gap: 1.15rem;
   padding: 1.35rem 1.5rem;
   border-radius: var(--radius-md);
-  background: var(--surface-card);
+  background: rgba(238, 245, 239, 0.84);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
   border: 1px solid var(--line);
   box-shadow: var(--shadow-card);
 }
@@ -356,7 +360,7 @@
 /* ===== ABOUT ===== */
 .about {
   padding-block: clamp(4rem, 7vw, 6.5rem);
-  background: var(--surface);
+  background: rgba(228, 239, 230, 0.22);
 }
 
 .about__layout {
@@ -438,7 +442,7 @@
 /* ===== MATERIALS & SERVICE AREAS ===== */
 .local-seo {
   padding-block: clamp(4rem, 7vw, 6rem);
-  background: var(--surface-alt);
+  background: rgba(213, 229, 216, 0.38);
 }
 
 .local-seo__grid {
@@ -451,7 +455,9 @@
   height: 100%;
   padding: clamp(1.75rem, 3.5vw, 2.5rem);
   border-radius: var(--radius-outer);
-  background: var(--surface-card);
+  background: rgba(238, 245, 239, 0.84);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
   border: 1px solid var(--line);
   box-shadow: var(--shadow-card);
 }
@@ -521,9 +527,9 @@
   .hero__art::after {
     background: radial-gradient(
       ellipse 88% 58% at 50% 34%,
-      rgba(228, 239, 230, 0.78) 6%,
-      rgba(228, 239, 230, 0.42) 48%,
-      transparent 90%
+      rgba(228, 239, 230, 0.42) 4%,
+      rgba(228, 239, 230, 0.18) 46%,
+      transparent 88%
     );
   }
 

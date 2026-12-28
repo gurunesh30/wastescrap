@@ -44,6 +44,7 @@ export default function ContactPage() {
       <div className="container">
         <FadeContent trigger="mount" duration={0.55}>
           <div className="contact-page__header">
+            <p className="contact-page__brand">AJ Traders</p>
             <h1 className="contact-page__title">
               Let&rsquo;s <span className="accent">Connect</span>
             </h1>
