@@ -6,7 +6,7 @@ export const BUSINESS = {
   email: 'novamobilespdm@gmail.com',
   emailHref: 'mailto:novamobilespdm@gmail.com',
   whatsappHref:
-    'https://wa.me/919965937339?text=Hi%2C%20I%20have%20metal%20scrap%20for%20pickup%20in%20Coimbatore',
+    'https://wa.me/919965937339?text=hi%2C%20i%20have%20scrap%20at%20home%0ALocation.',
   addressLine1: 'Palladam',
   addressLine2: 'Tiruppur, TN 641664, India',
   mapEmbedUrl:
